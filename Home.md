@@ -1,7 +1,7 @@
 # springboot framework 解读1
-**入口：SpringApplication.run(App.class,args);**
-引导包：org.springframework.boot
-原spring包：org.springframework
+****入口：SpringApplication.run(App.class,args);****
+**引导包：org.springframework.boot**
+**原spring包：org.springframework**
 
 
 Classes that can be used to bootstrap and launch a Spring application from a Java main method. By default class will 
@@ -38,13 +38,13 @@ For more advanced configuration a SpringApplication instance can be created and 
  
 SpringApplications can read beans from a variety of different sources. It is generally recommended that a single @Configuration class is used to bootstrap your application, however, any of the following sources can also be used: 
 •Class - A Java class to be loaded by AnnotatedBeanDefinitionReader
-类：通过 AnnotatedBeanDefinitionReader加载的类
+**类：通过 AnnotatedBeanDefinitionReader加载的类**
 •Resource - An XML resource to be loaded by XmlBeanDefinitionReader, or a groovy script to be loaded by GroovyBeanDefinitionReader
-资源：通过XmlBeanDefinitionReader加载xml文件或者GroovyBeanDefinitionReader加载的groovy脚本
+**资源：通过XmlBeanDefinitionReader加载xml文件或者GroovyBeanDefinitionReader加载的groovy脚本**
 •Package - A Java package to be scanned by ClassPathBeanDefinitionScanner
-包：可以被ClassPathBeanDefinitionScanner扫描的包
+**包：可以被ClassPathBeanDefinitionScanner扫描的包**
 •CharSequence - A class name, resource handle or package name to loaded as appropriate. If the CharSequence cannot be resolved to class and does not resolve to a Resource that exists it will be considered a Package.
-字符串：合适的类名，资源句柄，包名；如果不能被解析成类，资源，就会被认为包
+**字符串：合适的类名，资源句柄，包名；如果不能被解析成类，资源，就会被认为包**
 
 
 
